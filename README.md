@@ -22,9 +22,9 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ### Mainstream Fuzzers
 
-* [Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,781 | 🐛 270 | 🌐 Rust | 📅 2026-11-28 by [Paradigm](https://x.com/paradigm)
+* [Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,782 | 🐛 273 | 🌐 Rust | 📅 2026-11-29 by [Paradigm](https://x.com/paradigm)
 * [Echidna](https://github.com/crytic/echidna) ⭐ 3,203 | 🐛 104 | 🌐 Haskell | 📅 2026-11-28 by [Trail of Bits](https://x.com/trailofbits)
-* [Medusa](https://github.com/crytic/medusa) ⭐ 502 | 🐛 85 | 🌐 Go | 📅 2026-10-28 by [Trail of Bits](https://x.com/trailofbits)
+* [Medusa](https://github.com/crytic/medusa) ⭐ 501 | 🐛 85 | 🌐 Go | 📅 2026-10-28 by [Trail of Bits](https://x.com/trailofbits)
 
 ### Emerging/Specialized Fuzzers
 
@@ -78,10 +78,10 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ## Reusable properties
 
-* [ERC20](https://github.com/crytic/properties?tab=readme-ov-file#erc20-tests) ⭐ 371 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
-* [ERC721](https://github.com/crytic/properties?tab=readme-ov-file#erc721-tests) ⭐ 371 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
-* [ERC4626](https://github.com/crytic/properties?tab=readme-ov-file#erc4626-tests) ⭐ 371 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
-* [ABDKMath64x64](https://github.com/crytic/properties?tab=readme-ov-file#abdkmath64x64-tests) ⭐ 371 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ERC20](https://github.com/crytic/properties?tab=readme-ov-file#erc20-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ERC721](https://github.com/crytic/properties?tab=readme-ov-file#erc721-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ERC4626](https://github.com/crytic/properties?tab=readme-ov-file#erc4626-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ABDKMath64x64](https://github.com/crytic/properties?tab=readme-ov-file#abdkmath64x64-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
 * [ERCx Token Test Library](https://github.com/runtimeverification/ercx-tests) ⭐ 37 | 🐛 10 | 🌐 Solidity | 📅 2025-07-04 - A reusable collection of Foundry tests for several ERC token standards, by [Runtime Verification](https://x.com/rv_inc)
 * [ERC7540](https://github.com/Recon-Fuzz/erc7540-reusable-properties) ⭐ 14 | 🐛 0 | 🌐 Solidity | 📅 2026-04-01 by [Recon](https://x.com/getreconxyz)
 
@@ -89,7 +89,7 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ### Tutorials & Guides
 
-* [Echidna Tutorial](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna) ⭐ 2,489 | 🐛 61 | 🌐 Solidity | 📅 2026-10-22 by [Trail of Bits](https://x.com/trailofbits)
+* [Echidna Tutorial](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna) ⭐ 2,488 | 🐛 61 | 🌐 Solidity | 📅 2026-10-22 by [Trail of Bits](https://x.com/trailofbits)
 * [Benefits of Fuzzing](https://github.com/perimetersec/resources/blob/main/services/Benefits%20of%20Fuzzing.md) ⭐ 28 | 🐛 0 | 📅 2026-07-06 by [Perimeter](https://x.com/perimeter_sec)
 * [Medusa Official Documentation](https://secure-contracts.com/program-analysis/medusa/docs/src/index.html) by [Trail of Bits](https://x.com/trailofbits)
 * [Foundry Invariant Testing Official Documentation](https://www.getfoundry.sh/guides/invariant-testing)
@@ -167,4 +167,4 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

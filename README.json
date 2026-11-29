@@ -17,11 +17,11 @@
                 "id": 404320053,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T13:43:02Z",
-                "open_issues": 270,
+                "last_commit": "2026-11-29T10:25:25Z",
+                "open_issues": 273,
                 "owner": "foundry-rs",
                 "repo": "foundry",
-                "stars": 10781,
+                "stars": 10782,
                 "topics": [
                   "alloy",
                   "blockchain",
@@ -92,7 +92,7 @@
                 "open_issues": 85,
                 "owner": "crytic",
                 "repo": "medusa",
-                "stars": 502,
+                "stars": 501,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:34:03.592Z"
@@ -774,7 +774,7 @@
             "open_issues": 35,
             "owner": "crytic",
             "repo": "properties",
-            "stars": 371,
+            "stars": 372,
             "topics": []
           },
           "first_seen": "2026-08-28T19:34:03.592Z"
@@ -795,7 +795,7 @@
             "open_issues": 35,
             "owner": "crytic",
             "repo": "properties",
-            "stars": 371,
+            "stars": 372,
             "topics": []
           },
           "first_seen": "2026-08-28T19:34:03.592Z"
@@ -816,7 +816,7 @@
             "open_issues": 35,
             "owner": "crytic",
             "repo": "properties",
-            "stars": 371,
+            "stars": 372,
             "topics": []
           },
           "first_seen": "2026-08-28T19:34:03.592Z"
@@ -837,7 +837,7 @@
             "open_issues": 35,
             "owner": "crytic",
             "repo": "properties",
-            "stars": 371,
+            "stars": 372,
             "topics": []
           },
           "first_seen": "2026-08-28T19:34:03.592Z"
@@ -908,7 +908,7 @@
                 "open_issues": 61,
                 "owner": "crytic",
                 "repo": "building-secure-contracts",
-                "stars": 2489,
+                "stars": 2488,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:34:03.592Z"
@@ -951,7 +951,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:20:33.560Z",
+    "last_updated": "2026-11-29T16:27:58.938Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of tools, articles, research, and guides for fuzzing smart contracts on the Ethereum Virtual Machine (EVM).",
@@ -963,7 +963,7 @@
       "open_issues": 0,
       "owner": "perimetersec",
       "repo": "evm-fuzzing-resources",
-      "stars": 256,
+      "stars": 257,
       "topics": [
         "awesome-list",
         "echidna",
