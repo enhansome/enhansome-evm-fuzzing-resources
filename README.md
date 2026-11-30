@@ -22,8 +22,8 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ### Mainstream Fuzzers
 
-* [Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,782 | 🐛 273 | 🌐 Rust | 📅 2026-11-29 by [Paradigm](https://x.com/paradigm)
-* [Echidna](https://github.com/crytic/echidna) ⭐ 3,203 | 🐛 104 | 🌐 Haskell | 📅 2026-11-28 by [Trail of Bits](https://x.com/trailofbits)
+* [Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,785 | 🐛 288 | 🌐 Rust | 📅 2026-11-30 by [Paradigm](https://x.com/paradigm)
+* [Echidna](https://github.com/crytic/echidna) ⭐ 3,204 | 🐛 105 | 🌐 Haskell | 📅 2026-11-29 by [Trail of Bits](https://x.com/trailofbits)
 * [Medusa](https://github.com/crytic/medusa) ⭐ 501 | 🐛 85 | 🌐 Go | 📅 2026-10-28 by [Trail of Bits](https://x.com/trailofbits)
 
 ### Emerging/Specialized Fuzzers
@@ -44,7 +44,7 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ### Utils
 
-* [fuzz-utils](https://github.com/crytic/fuzz-utils) ⭐ 115 | 🐛 19 | 🌐 Solidity | 📅 2025-08-25 - Set of Python tools to improve the developer experience when using smart contract fuzzing, by [Trail of Bits](https://x.com/trailofbits)
+* [fuzz-utils](https://github.com/crytic/fuzz-utils) ⭐ 116 | 🐛 19 | 🌐 Solidity | 📅 2025-08-25 - Set of Python tools to improve the developer experience when using smart contract fuzzing, by [Trail of Bits](https://x.com/trailofbits)
 * [Recon VS Code Extension](https://github.com/Recon-Fuzz/recon-extension) ⭐ 37 | 🐛 13 | 🌐 TypeScript | 📅 2026-06-16 - Seamless integration of Foundry, Medusa, and Echidna, by [Recon](https://x.com/getreconxyz)
 * [CloudExec](https://github.com/crytic/cloudexec) ⭐ 22 | 🐛 21 | 🌐 Go | 📅 2026-01-15 - A general purpose foundation for cloud-based fuzzing, by [Trail of Bits](https://x.com/trailofbits)
 * [Echidna Coverage Reporter](https://github.com/Simon-Busch/echidna-coverage) ⭐ 11 | 🐛 1 | 🌐 TypeScript | 📅 2025-02-02 - A TypeScript tool to parse and analyze Echidna code coverage reports for Solidity smart contracts, by [0xsi](https://x.com/_0xsi)
@@ -56,7 +56,7 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ## AI
 
-* [Fizz](https://github.com/pashov/skills/tree/main/fizz) ⭐ 1,330 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-21 - AI skill for generating Solidity fuzzing suites, by [Pashov Audit Group](https://x.com/PashovAuditGrp)
+* [Fizz](https://github.com/pashov/skills/tree/main/fizz) ⭐ 1,332 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-21 - AI skill for generating Solidity fuzzing suites, by [Pashov Audit Group](https://x.com/PashovAuditGrp)
 * [Recon Magic Framework](https://github.com/Recon-Fuzz/recon-magic-framework) ⭐ 27 | 🐛 34 | 🌐 Python | 📅 2026-05-06 - Autonomous Solidity fuzzing via a multi-agent orchestration framework, by [Recon](https://x.com/getreconxyz)
 * [Ultrafuzz: end-to-end agentic fuzzing for Solidity smart contracts](https://www.monad.xyz/blog/ultrafuzz) by [Monad](https://x.com/monad)
 * [Vibe Fuzzing Guide for Wake's Manually-Guided Fuzzing](https://ackee.xyz/blog/vibe-fuzzing-guide-for-wakes-manually-guided-fuzzing/) by [Naoki Yoshida](https://x.com/meditationduck)
@@ -78,10 +78,10 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ## Reusable properties
 
-* [ERC20](https://github.com/crytic/properties?tab=readme-ov-file#erc20-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
-* [ERC721](https://github.com/crytic/properties?tab=readme-ov-file#erc721-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
-* [ERC4626](https://github.com/crytic/properties?tab=readme-ov-file#erc4626-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
-* [ABDKMath64x64](https://github.com/crytic/properties?tab=readme-ov-file#abdkmath64x64-tests) ⭐ 372 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ERC20](https://github.com/crytic/properties?tab=readme-ov-file#erc20-tests) ⭐ 373 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ERC721](https://github.com/crytic/properties?tab=readme-ov-file#erc721-tests) ⭐ 373 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ERC4626](https://github.com/crytic/properties?tab=readme-ov-file#erc4626-tests) ⭐ 373 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
+* [ABDKMath64x64](https://github.com/crytic/properties?tab=readme-ov-file#abdkmath64x64-tests) ⭐ 373 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09 by [Trail of Bits](https://x.com/trailofbits)
 * [ERCx Token Test Library](https://github.com/runtimeverification/ercx-tests) ⭐ 37 | 🐛 10 | 🌐 Solidity | 📅 2025-07-04 - A reusable collection of Foundry tests for several ERC token standards, by [Runtime Verification](https://x.com/rv_inc)
 * [ERC7540](https://github.com/Recon-Fuzz/erc7540-reusable-properties) ⭐ 14 | 🐛 0 | 🌐 Solidity | 📅 2026-04-01 by [Recon](https://x.com/getreconxyz)
 
@@ -89,7 +89,7 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 
 ### Tutorials & Guides
 
-* [Echidna Tutorial](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna) ⭐ 2,488 | 🐛 61 | 🌐 Solidity | 📅 2026-10-22 by [Trail of Bits](https://x.com/trailofbits)
+* [Echidna Tutorial](https://github.com/crytic/building-secure-contracts/tree/master/program-analysis/echidna) ⭐ 2,487 | 🐛 61 | 🌐 Solidity | 📅 2026-10-22 by [Trail of Bits](https://x.com/trailofbits)
 * [Benefits of Fuzzing](https://github.com/perimetersec/resources/blob/main/services/Benefits%20of%20Fuzzing.md) ⭐ 28 | 🐛 0 | 📅 2026-07-06 by [Perimeter](https://x.com/perimeter_sec)
 * [Medusa Official Documentation](https://secure-contracts.com/program-analysis/medusa/docs/src/index.html) by [Trail of Bits](https://x.com/trailofbits)
 * [Foundry Invariant Testing Official Documentation](https://www.getfoundry.sh/guides/invariant-testing)
@@ -163,8 +163,8 @@ If you have suggestions regarding the content, feel free to reach out on X or op
 ## Fuzzing Background
 
 * [The Fuzzing Book](https://www.fuzzingbook.org/) - Tools and Techniques for Generating Software Tests, by [Multiple Authors](https://x.com/FuzzingBook)
-* [Awesome Fuzzing](https://github.com/secfigo/Awesome-Fuzzing) ⭐ 5,958 | 🐛 12 | 📅 2024-04-03 - A curated list of fuzzing resources for learning Fuzzing, by [Mohammed A. Imran](https://x.com/secfigo)
+* [Awesome Fuzzing](https://github.com/secfigo/Awesome-Fuzzing) ⭐ 5,959 | 🐛 12 | 📅 2024-04-03 - A curated list of fuzzing resources for learning Fuzzing, by [Mohammed A. Imran](https://x.com/secfigo)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
