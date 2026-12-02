@@ -17,11 +17,11 @@
                 "id": 404320053,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T20:07:47Z",
-                "open_issues": 288,
+                "last_commit": "2026-12-02T02:21:13Z",
+                "open_issues": 273,
                 "owner": "foundry-rs",
                 "repo": "foundry",
-                "stars": 10785,
+                "stars": 10794,
                 "topics": [
                   "alloy",
                   "blockchain",
@@ -59,7 +59,7 @@
                 "id": 101585932,
                 "language": "Haskell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T23:36:52Z",
+                "last_commit": "2026-12-01T20:48:26Z",
                 "open_issues": 105,
                 "owner": "crytic",
                 "repo": "echidna",
@@ -494,7 +494,7 @@
             "open_issues": 23,
             "owner": "pashov",
             "repo": "skills",
-            "stars": 1332,
+            "stars": 1333,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -951,7 +951,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:28:22.756Z",
+    "last_updated": "2026-12-02T04:54:11.225Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of tools, articles, research, and guides for fuzzing smart contracts on the Ethereum Virtual Machine (EVM).",
