@@ -17,11 +17,11 @@
                 "id": 404320053,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T02:21:13Z",
-                "open_issues": 273,
+                "last_commit": "2026-12-03T08:50:19Z",
+                "open_issues": 279,
                 "owner": "foundry-rs",
                 "repo": "foundry",
-                "stars": 10794,
+                "stars": 10796,
                 "topics": [
                   "alloy",
                   "blockchain",
@@ -59,11 +59,11 @@
                 "id": 101585932,
                 "language": "Haskell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T20:48:26Z",
-                "open_issues": 105,
+                "last_commit": "2026-12-03T04:19:22Z",
+                "open_issues": 106,
                 "owner": "crytic",
                 "repo": "echidna",
-                "stars": 3204,
+                "stars": 3207,
                 "topics": [
                   "ethereum",
                   "evm",
@@ -88,11 +88,11 @@
                 "id": 401814297,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-10-28T23:54:46Z",
-                "open_issues": 85,
+                "last_commit": "2026-12-02T17:00:51Z",
+                "open_issues": 86,
                 "owner": "crytic",
                 "repo": "medusa",
-                "stars": 501,
+                "stars": 502,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:34:03.592Z"
@@ -181,7 +181,7 @@
                 "open_issues": 1,
                 "owner": "Recon-Fuzz",
                 "repo": "recon-fuzzer",
-                "stars": 20,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:34:03.592Z"
@@ -494,7 +494,7 @@
             "open_issues": 23,
             "owner": "pashov",
             "repo": "skills",
-            "stars": 1333,
+            "stars": 1335,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -951,7 +951,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:54:11.225Z",
+    "last_updated": "2026-12-03T09:20:58.749Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of tools, articles, research, and guides for fuzzing smart contracts on the Ethereum Virtual Machine (EVM).",
